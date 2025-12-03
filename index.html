@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Learning Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Menu Screen -->
+    <div class="menu-screen" id="menu-screen">
+        <div class="menu-container">
+            <h1 class="menu-title">Language Learning</h1>
+            <p class="menu-subtitle">Select a deck to start</p>
+            <div class="deck-list">
+                <button class="deck-card" data-deck="harry-potter">
+                    <div class="deck-icon">📚</div>
+                    <div class="deck-name">Harry Potter</div>
+                    <div class="deck-info">10 cards</div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card Study Screen -->
+    <div class="container" id="study-screen" style="display: none;">
+        <header>
+            <button class="back-button" id="back-button">← Back</button>
+            <div class="progress">
+                <span class="card-count">Card <span id="current-card">1</span> of <span id="total-cards">10</span></span>
+            </div>
+        </header>
+
+        <div class="card-container">
+            <div class="card" id="card">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-content">
+                            <p class="card-label">Front</p>
+                            <h2 id="card-front-text">Hello</h2>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <div class="card-content">
+                            <p class="card-label">Back</p>
+                            <h2 id="card-back-text">Hola</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="rating-buttons" id="rating-buttons">
+                <button class="rating-btn again" data-rating="again"></button>
+                <button class="rating-btn bad" data-rating="bad"></button>
+                <button class="rating-btn medium" data-rating="medium"></button>
+                <button class="rating-btn easy" data-rating="easy"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
